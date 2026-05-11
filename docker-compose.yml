@@ -1,0 +1,38 @@
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: soccer_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-soccer}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-soccer_secret}
+      POSTGRES_DB: ${POSTGRES_DB:-soccer_dw}
+    ports:
+      - "${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - soccer_pgdata:/var/lib/postgresql/data
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/10_schema.sql:ro
+      - ./sql/marts/mart_window_examples.sql:/docker-entrypoint-initdb.d/20_mart_window_examples.sql:ro
+
+  redpanda:
+    image: docker.redpanda.com/redpandadata/redpanda:v23.3.17
+    container_name: soccer_redpanda
+    restart: unless-stopped
+    command:
+      - redpanda
+      - start
+      - --kafka-addr
+      - internal://0.0.0.0:9092,external://0.0.0.0:19092
+      - --advertise-kafka-addr
+      - internal://redpanda:9092,external://localhost:19092
+      - --mode
+      - dev-container
+      - --smp
+      - "1"
+      - --default-log-level
+      - warn
+    ports:
+      - "19092:19092"
+
+volumes:
+  soccer_pgdata:

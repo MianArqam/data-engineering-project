@@ -1,0 +1,1 @@
+Flyway/Alembic-compatible snapshots can live here — the authoritative bootstrap for Postgres in this repo is **`/sql/schema.sql`** plus **`/sql/marts/mart_window_examples.sql`** which `docker-compose` mounts into `/docker-entrypoint-initdb.d/`.

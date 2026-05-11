@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+.vscode/
+checkpoints/
+.env
+.ipynb_checkpoints/
+*.log
+/tmp/
+**/metastore_db/
+**/spark-warehouse/
+web/frontend/node_modules/
+web/frontend/dist/
+.local_deps/
+

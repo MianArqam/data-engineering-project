@@ -1,0 +1,30 @@
+HOW TO EXPORT YOUR REPORT TO A GORGEOUS PDF (SUBMISSION-READY)
+============================================================
+
+Your academic report is saved in full professional detail at:
+reports/P_2022294_2022119_2022129.md
+
+To convert this Markdown file to a beautiful PDF named "P_2022294_2022119_2022129.pdf" for submission, you can use any of the following quick methods:
+
+METHOD 1: Using VS Code (Recommended & Simplest)
+-----------------------------------------------
+1. Open the file `reports/P_2022294_2022119_2022129.md` in VS Code.
+2. Install the popular VS Code extension: "Markdown PDF" (by yzane).
+3. Right-click anywhere in the markdown file editor.
+4. Select "Markdown PDF: Export (pdf)" from the context menu.
+5. A gorgeous, styled PDF file will be generated instantly in the same folder!
+
+METHOD 2: Using an Online Markdown Editor
+-----------------------------------------
+1. Go to an online markdown editor like: https://dillinger.io/ or https://stackedit.io/
+2. Copy and paste the entire contents of `reports/P_2022294_2022119_2022129.md` into the editor.
+3. Select "Export" -> "PDF" or "Print" -> "Save as PDF" from your web browser.
+
+METHOD 3: Using Google Docs / Microsoft Word
+-------------------------------------------
+1. Copy and paste the text into Google Docs or Word.
+2. Go to File -> Download -> PDF Document (.pdf).
+
+All your screenshots have been copied locally to:
+`reports/screenshots/`
+This ensures that when you zip your project or convert the report, all images and diagrams remain fully embedded, complete, and perfectly visible to your teacher!

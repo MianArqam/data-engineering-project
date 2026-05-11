@@ -1,0 +1,121 @@
+season_label,round,match_date,home_team,away_team,goals_home,goals_away,notes,sid
+2021-22,Group A,2021-03-01,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,0
+2021-22,R16,2021-04-02,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,1
+2021-22,QF,2021-05-03,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,2
+2021-22,Group A,2021-06-04,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,3
+2021-22,R16,2021-07-05,Barcelona,Real Madrid,0,2,synthetic-sample-replace-with-kaggle,4
+2021-22,QF,2021-08-06,Inter Milan,Bayern München,1,0,synthetic-sample-replace-with-kaggle,5
+2021-22,Group A,2021-09-07,Real Madrid,Man City,2,1,synthetic-sample-replace-with-kaggle,6
+2021-22,R16,2021-10-08,Bayern München,PSG,3,2,synthetic-sample-replace-with-kaggle,7
+2021-22,QF,2021-11-09,Man City,Barcelona,0,0,synthetic-sample-replace-with-kaggle,8
+2021-22,Group A,2021-12-10,PSG,Inter Milan,1,1,synthetic-sample-replace-with-kaggle,9
+2021-22,R16,2021-13-11,Barcelona,Real Madrid,2,2,synthetic-sample-replace-with-kaggle,10
+2021-22,QF,2021-03-12,Inter Milan,Bayern München,3,0,synthetic-sample-replace-with-kaggle,11
+2021-22,Group A,2021-04-13,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,12
+2021-22,R16,2021-05-14,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,13
+2021-22,QF,2021-06-15,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,14
+2021-22,Group A,2021-07-16,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,15
+2021-22,R16,2021-08-17,Barcelona,Real Madrid,0,2,synthetic-sample-replace-with-kaggle,16
+2021-22,QF,2021-09-18,Inter Milan,Bayern München,1,0,synthetic-sample-replace-with-kaggle,17
+2021-22,Group A,2021-10-19,Real Madrid,Man City,2,1,synthetic-sample-replace-with-kaggle,18
+2021-22,R16,2021-11-20,Bayern München,PSG,3,2,synthetic-sample-replace-with-kaggle,19
+2021-22,QF,2021-12-21,Man City,Barcelona,0,0,synthetic-sample-replace-with-kaggle,20
+2021-22,Group A,2021-13-22,PSG,Inter Milan,1,1,synthetic-sample-replace-with-kaggle,21
+2021-22,R16,2021-03-23,Barcelona,Real Madrid,2,2,synthetic-sample-replace-with-kaggle,22
+2021-22,QF,2021-04-24,Inter Milan,Bayern München,3,0,synthetic-sample-replace-with-kaggle,23
+2021-22,Group A,2021-05-25,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,24
+2021-22,R16,2021-06-26,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,25
+2021-22,QF,2021-07-01,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,26
+2021-22,Group A,2021-08-02,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,27
+2021-22,R16,2021-09-03,Barcelona,Real Madrid,0,2,synthetic-sample-replace-with-kaggle,28
+2021-22,QF,2021-10-04,Inter Milan,Bayern München,1,0,synthetic-sample-replace-with-kaggle,29
+2021-22,Group A,2021-11-05,Real Madrid,Man City,2,1,synthetic-sample-replace-with-kaggle,30
+2021-22,R16,2021-12-06,Bayern München,PSG,3,2,synthetic-sample-replace-with-kaggle,31
+2021-22,QF,2021-13-07,Man City,Barcelona,0,0,synthetic-sample-replace-with-kaggle,32
+2021-22,Group A,2021-03-08,PSG,Inter Milan,1,1,synthetic-sample-replace-with-kaggle,33
+2021-22,R16,2021-04-09,Barcelona,Real Madrid,2,2,synthetic-sample-replace-with-kaggle,34
+2021-22,QF,2021-05-10,Inter Milan,Bayern München,3,0,synthetic-sample-replace-with-kaggle,35
+2021-22,Group A,2021-06-11,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,36
+2021-22,R16,2021-07-12,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,37
+2021-22,QF,2021-08-13,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,38
+2021-22,Group A,2021-09-14,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,39
+2022-23,Group A,2022-03-01,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,40
+2022-23,R16,2022-04-02,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,41
+2022-23,QF,2022-05-03,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,42
+2022-23,Group A,2022-06-04,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,43
+2022-23,R16,2022-07-05,Barcelona,Real Madrid,0,2,synthetic-sample-replace-with-kaggle,44
+2022-23,QF,2022-08-06,Inter Milan,Bayern München,1,0,synthetic-sample-replace-with-kaggle,45
+2022-23,Group A,2022-09-07,Real Madrid,Man City,2,1,synthetic-sample-replace-with-kaggle,46
+2022-23,R16,2022-10-08,Bayern München,PSG,3,2,synthetic-sample-replace-with-kaggle,47
+2022-23,QF,2022-11-09,Man City,Barcelona,0,0,synthetic-sample-replace-with-kaggle,48
+2022-23,Group A,2022-12-10,PSG,Inter Milan,1,1,synthetic-sample-replace-with-kaggle,49
+2022-23,R16,2022-13-11,Barcelona,Real Madrid,2,2,synthetic-sample-replace-with-kaggle,50
+2022-23,QF,2022-03-12,Inter Milan,Bayern München,3,0,synthetic-sample-replace-with-kaggle,51
+2022-23,Group A,2022-04-13,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,52
+2022-23,R16,2022-05-14,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,53
+2022-23,QF,2022-06-15,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,54
+2022-23,Group A,2022-07-16,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,55
+2022-23,R16,2022-08-17,Barcelona,Real Madrid,0,2,synthetic-sample-replace-with-kaggle,56
+2022-23,QF,2022-09-18,Inter Milan,Bayern München,1,0,synthetic-sample-replace-with-kaggle,57
+2022-23,Group A,2022-10-19,Real Madrid,Man City,2,1,synthetic-sample-replace-with-kaggle,58
+2022-23,R16,2022-11-20,Bayern München,PSG,3,2,synthetic-sample-replace-with-kaggle,59
+2022-23,QF,2022-12-21,Man City,Barcelona,0,0,synthetic-sample-replace-with-kaggle,60
+2022-23,Group A,2022-13-22,PSG,Inter Milan,1,1,synthetic-sample-replace-with-kaggle,61
+2022-23,R16,2022-03-23,Barcelona,Real Madrid,2,2,synthetic-sample-replace-with-kaggle,62
+2022-23,QF,2022-04-24,Inter Milan,Bayern München,3,0,synthetic-sample-replace-with-kaggle,63
+2022-23,Group A,2022-05-25,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,64
+2022-23,R16,2022-06-26,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,65
+2022-23,QF,2022-07-01,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,66
+2022-23,Group A,2022-08-02,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,67
+2022-23,R16,2022-09-03,Barcelona,Real Madrid,0,2,synthetic-sample-replace-with-kaggle,68
+2022-23,QF,2022-10-04,Inter Milan,Bayern München,1,0,synthetic-sample-replace-with-kaggle,69
+2022-23,Group A,2022-11-05,Real Madrid,Man City,2,1,synthetic-sample-replace-with-kaggle,70
+2022-23,R16,2022-12-06,Bayern München,PSG,3,2,synthetic-sample-replace-with-kaggle,71
+2022-23,QF,2022-13-07,Man City,Barcelona,0,0,synthetic-sample-replace-with-kaggle,72
+2022-23,Group A,2022-03-08,PSG,Inter Milan,1,1,synthetic-sample-replace-with-kaggle,73
+2022-23,R16,2022-04-09,Barcelona,Real Madrid,2,2,synthetic-sample-replace-with-kaggle,74
+2022-23,QF,2022-05-10,Inter Milan,Bayern München,3,0,synthetic-sample-replace-with-kaggle,75
+2022-23,Group A,2022-06-11,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,76
+2022-23,R16,2022-07-12,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,77
+2022-23,QF,2022-08-13,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,78
+2022-23,Group A,2022-09-14,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,79
+2023-24,Group A,2023-03-01,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,80
+2023-24,R16,2023-04-02,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,81
+2023-24,QF,2023-05-03,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,82
+2023-24,Group A,2023-06-04,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,83
+2023-24,R16,2023-07-05,Barcelona,Real Madrid,0,2,synthetic-sample-replace-with-kaggle,84
+2023-24,QF,2023-08-06,Inter Milan,Bayern München,1,0,synthetic-sample-replace-with-kaggle,85
+2023-24,Group A,2023-09-07,Real Madrid,Man City,2,1,synthetic-sample-replace-with-kaggle,86
+2023-24,R16,2023-10-08,Bayern München,PSG,3,2,synthetic-sample-replace-with-kaggle,87
+2023-24,QF,2023-11-09,Man City,Barcelona,0,0,synthetic-sample-replace-with-kaggle,88
+2023-24,Group A,2023-12-10,PSG,Inter Milan,1,1,synthetic-sample-replace-with-kaggle,89
+2023-24,R16,2023-13-11,Barcelona,Real Madrid,2,2,synthetic-sample-replace-with-kaggle,90
+2023-24,QF,2023-03-12,Inter Milan,Bayern München,3,0,synthetic-sample-replace-with-kaggle,91
+2023-24,Group A,2023-04-13,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,92
+2023-24,R16,2023-05-14,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,93
+2023-24,QF,2023-06-15,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,94
+2023-24,Group A,2023-07-16,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,95
+2023-24,R16,2023-08-17,Barcelona,Real Madrid,0,2,synthetic-sample-replace-with-kaggle,96
+2023-24,QF,2023-09-18,Inter Milan,Bayern München,1,0,synthetic-sample-replace-with-kaggle,97
+2023-24,Group A,2023-10-19,Real Madrid,Man City,2,1,synthetic-sample-replace-with-kaggle,98
+2023-24,R16,2023-11-20,Bayern München,PSG,3,2,synthetic-sample-replace-with-kaggle,99
+2023-24,QF,2023-12-21,Man City,Barcelona,0,0,synthetic-sample-replace-with-kaggle,100
+2023-24,Group A,2023-13-22,PSG,Inter Milan,1,1,synthetic-sample-replace-with-kaggle,101
+2023-24,R16,2023-03-23,Barcelona,Real Madrid,2,2,synthetic-sample-replace-with-kaggle,102
+2023-24,QF,2023-04-24,Inter Milan,Bayern München,3,0,synthetic-sample-replace-with-kaggle,103
+2023-24,Group A,2023-05-25,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,104
+2023-24,R16,2023-06-26,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,105
+2023-24,QF,2023-07-01,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,106
+2023-24,Group A,2023-08-02,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,107
+2023-24,R16,2023-09-03,Barcelona,Real Madrid,0,2,synthetic-sample-replace-with-kaggle,108
+2023-24,QF,2023-10-04,Inter Milan,Bayern München,1,0,synthetic-sample-replace-with-kaggle,109
+2023-24,Group A,2023-11-05,Real Madrid,Man City,2,1,synthetic-sample-replace-with-kaggle,110
+2023-24,R16,2023-12-06,Bayern München,PSG,3,2,synthetic-sample-replace-with-kaggle,111
+2023-24,QF,2023-13-07,Man City,Barcelona,0,0,synthetic-sample-replace-with-kaggle,112
+2023-24,Group A,2023-03-08,PSG,Inter Milan,1,1,synthetic-sample-replace-with-kaggle,113
+2023-24,R16,2023-04-09,Barcelona,Real Madrid,2,2,synthetic-sample-replace-with-kaggle,114
+2023-24,QF,2023-05-10,Inter Milan,Bayern München,3,0,synthetic-sample-replace-with-kaggle,115
+2023-24,Group A,2023-06-11,Real Madrid,Man City,0,1,synthetic-sample-replace-with-kaggle,116
+2023-24,R16,2023-07-12,Bayern München,PSG,1,2,synthetic-sample-replace-with-kaggle,117
+2023-24,QF,2023-08-13,Man City,Barcelona,2,0,synthetic-sample-replace-with-kaggle,118
+2023-24,Group A,2023-09-14,PSG,Inter Milan,3,1,synthetic-sample-replace-with-kaggle,119
